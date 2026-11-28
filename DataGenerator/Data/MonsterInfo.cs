@@ -479,26 +479,26 @@ namespace DataGenerator.Data
             }
 
 
-            string path = PathMod.ModPath(Path.Join("MODS", "Enable_Mission_Board", LuaEngine.SCRIPT_PATH, "enable_mission_board", "client_gen.lua"));
+            string path = PathMod.ModPath(Path.Join("MODS", "Mission_Board_Mod", LuaEngine.SCRIPT_PATH, "mission_board_mod", "client_gen.lua"));
             using (StreamWriter file = new StreamWriter(path))
             {
                 file.Write("--[[\n" +
                 "    client_gen.lua\n" +
                 "    A generated collection of rescuees/outlaws\n" +
                 "]]--\n" +
-                "MISSION_GEN.POKEMON = {}\n" +
+                "MISSION_GEN_DATA.pokemon = {}\n" +
                 "\n" +
-                "MISSION_GEN.POKEMON[\"TIER_LOW\"] = {\n");
+                "MISSION_GEN_DATA.pokemon[\"TIER_LOW\"] = {\n");
                 for (int ii = 0; ii < low.Count; ii++)
                     low[ii] = "\"" + low[ii] + "\"";
                 file.Write(String.Join(", ", low));
                 file.Write("}\n\n");
-                file.Write("MISSION_GEN.POKEMON[\"TIER_MID\"] = {\n");
+                file.Write("MISSION_GEN_DATA.pokemon[\"TIER_MID\"] = {\n");
                 for (int ii = 0; ii < mid.Count; ii++)
                     mid[ii] = "\"" + mid[ii] + "\"";
                 file.Write(String.Join(", ", mid));
                 file.Write("}\n\n");
-                file.Write("MISSION_GEN.POKEMON[\"TIER_HIGH\"] = {\n");
+                file.Write("MISSION_GEN_DATA.pokemon[\"TIER_HIGH\"] = {\n");
                 for (int ii = 0; ii < high.Count; ii++)
                     high[ii] = "\"" + high[ii] + "\"";
                 file.Write(String.Join(", ", high));

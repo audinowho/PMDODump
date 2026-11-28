@@ -2,7 +2,7 @@
 
 * Castaway Cave disallows escape orbs during the escape sequence.
 * Grav Apple: Power 1.5x in Gravity.
-* Enable Mission Board Mod gives new rewards: The client may ask to join the team, or give exclusive items.
-* Enable Mission Board Mod no longer conflicts with zone unlocks/sidequest completion.
+* Music Box reclassified to Treasure (cannot be lost)
+* Mission Board Mod by MistressNebula is now supported in base game, as a successor to Enable Mission Board Mod.  This resolves several issues with spawning and map transition, rebalances and gives new rewards: The client may ask to join the team, or give exclusive items.  It also provides a library mission_board_mod for easy construction of mission boards for modders.
 * RC: Added Rotom Catalog for changing Rotom formes.
 * Modding: Fix an issue that causes editing Start Params to remove SightShape from the XML
