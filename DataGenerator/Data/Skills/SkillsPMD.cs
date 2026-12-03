@@ -3069,7 +3069,7 @@ namespace DataGenerator.Data
                     newData.Element = "normal";
                     newData.Category = BattleData.SkillCategory.Physical;
                     newData.HitRate = -1;
-                    newData.OnHits.Add(-1, new CutHPDamageEvent());
+                    newData.OnHits.Add(-1, new CutHPDamageEvent(2));
                     newData.ElementEffects.Add(0, new NormalizeEvent());
                     newData.OnHitTiles.Add(0, new RemoveItemEvent(true));
                     newData.OnHitTiles.Add(0, new RemoveTrapEvent());
@@ -3079,7 +3079,7 @@ namespace DataGenerator.Data
                     skill.Data.BeforeHits.Add(-5, new AlignmentDifferentEvent(Alignment.Self, newData));
                 }
 
-                skill.Data.OnHits.Add(-1, new CutHPDamageEvent());
+                skill.Data.OnHits.Add(-1, new CutHPDamageEvent(2));
                 skill.Data.OnHitTiles.Add(0, new RemoveItemEvent(true));
                 skill.Data.OnHitTiles.Add(0, new RemoveTrapEvent());
                 skill.Data.OnHitTiles.Add(0, new RemoveTerrainStateEvent("", new EmptyFiniteEmitter(), new FlagType(typeof(WallTerrainState))));
@@ -3946,7 +3946,7 @@ namespace DataGenerator.Data
                 newData.Element = "normal";
                 newData.Category = BattleData.SkillCategory.Physical;
                 newData.HitRate = -1;
-                newData.OnHits.Add(-1, new CutHPDamageEvent());
+                newData.OnHits.Add(-1, new CutHPDamageEvent(2));
                 newData.ElementEffects.Add(0, new NormalizeEvent());
                 newData.OnHitTiles.Add(0, new RemoveItemEvent(true));
                 newData.OnHitTiles.Add(0, new RemoveTrapEvent());
@@ -3955,7 +3955,7 @@ namespace DataGenerator.Data
                 newData.OnHitTiles.Add(0, new RemoveTerrainStateEvent("", cuttingEmitter2, new FlagType(typeof(FoliageTerrainState))));
                 skill.Data.BeforeHits.Add(-5, new AlignmentDifferentEvent(Alignment.Self, newData));
 
-                skill.Data.OnHits.Add(-1, new CutHPDamageEvent());
+                skill.Data.OnHits.Add(-1, new CutHPDamageEvent(2));
                 skill.Data.OnHitTiles.Add(0, new RemoveItemEvent(true));
                 skill.Data.OnHitTiles.Add(0, new RemoveTrapEvent());
                 skill.Data.OnHitTiles.Add(0, new RemoveTerrainStateEvent("", new EmptyFiniteEmitter(), new FlagType(typeof(WallTerrainState))));
@@ -4182,7 +4182,7 @@ namespace DataGenerator.Data
                 skill.Data.Category = BattleData.SkillCategory.Physical;
                 skill.Data.SkillStates.Set(new ContactState());
                 skill.Data.HitRate = 100;
-                skill.Data.OnHits.Add(-1, new CutHPDamageEvent());
+                skill.Data.OnHits.Add(-1, new CutHPDamageEvent(2));
                 skill.Strikes = 1;
                 skill.HitboxAction = new AttackAction();
                 ((AttackAction)skill.HitboxAction).CharAnimData = new CharAnimFrameType(18);//Bite

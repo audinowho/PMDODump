@@ -2160,7 +2160,7 @@ namespace DataGenerator.Data
                 item.Name = new LocalText("Halving Orb");
                 item.Desc = new LocalText("An orb that halves the HP of all enemies. It affects all enemies up to 5 tiles away.");
                 item.Sprite = "Orb_Red";
-                item.UseEvent.OnHits.Add(-1, new CutHPDamageEvent());
+                item.UseEvent.OnHits.Add(-1, new CutHPDamageEvent(2));
                 item.UseAction = new AreaAction();
                 ((AreaAction)item.UseAction).Range = 5;
                 ((AreaAction)item.UseAction).Speed = 10;
