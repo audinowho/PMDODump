@@ -575,6 +575,8 @@ namespace DataGenerator.Data
                 item.Name = new LocalText("Reviver Seed");
                 item.Desc = new LocalText("A seed that revives a fainted Pokémon, then becomes a Plain Seed after use.");
                 item.Sprite = "Seed_Yellow";
+                item.BagEffect = true;
+                item.OnDeaths.Add(5, new AutoReviveEvent(true));
                 item.ItemStates.Set(new ReviveState(1, 1, "seed_plain"));
             }
             else if (ii == 102)

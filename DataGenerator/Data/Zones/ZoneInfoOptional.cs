@@ -7852,13 +7852,13 @@ namespace DataGenerator.Data
 
                 //sleeping
                 poolSpawn.Spawns.Add(GetTeamMob("barboach", "", "water_sport", "mud_bomb", "snore", "", new RandRange(25), "wander_normal", true), new IntRange(0, 4), 10);
-                poolSpawn.Spawns.Add(GetTeamMob("noibat", "", "wing_attack", "bite", "", "", new RandRange(23), "wander_normal"), new IntRange(0, 4), 10);
-                poolSpawn.Spawns.Add(GetTeamMob(new MonsterID("diglett", 1, "", Gender.Unknown), "tangling_hair", "growl", "mud_bomb", "", "", new RandRange(23), "wander_normal"), new IntRange(0, 4), 10);
+                poolSpawn.Spawns.Add(GetTeamMob("psyduck", "", "confusion", "water_gun", "", "", new RandRange(24), "wander_normal"), new IntRange(0, 4), 10);
+                poolSpawn.Spawns.Add(GetTeamMob(new MonsterID("diglett", 1, "", Gender.Unknown), "tangling_hair", "sucker_punch", "", "", "", new RandRange(23), "wander_normal"), new IntRange(0, 4), 10);
                 poolSpawn.Spawns.Add(GetTeamMob("paras", "dry_skin", "leech_life", "stun_spore", "", "", new RandRange(23), "wander_normal"), new IntRange(0, 4), 10);
                 poolSpawn.Spawns.Add(GetTeamMob("numel", "", "flame_burst", "", "", "", new RandRange(27), "wander_normal"), new IntRange(2, 6), 10);
-                poolSpawn.Spawns.Add(GetTeamMob("elekid", "", "swift", "shock_wave", "", "", new RandRange(26), "wander_normal"), new IntRange(2, 6), 10);
+                poolSpawn.Spawns.Add(GetTeamMob("elekid", "", "shock_wave", "", "", "", new RandRange(26), "wander_normal"), new IntRange(2, 6), 10);
+                poolSpawn.Spawns.Add(GetTeamMob("noibat", "", "wing_attack", "bite", "", "", new RandRange(28), "wander_normal"), new IntRange(2, 6), 10);
                 poolSpawn.Spawns.Add(GetTeamMob("croagunk", "dry_skin", "poison_sting", "revenge", "", "", new RandRange(28), "wander_normal"), new IntRange(2, 6), 10);
-                poolSpawn.Spawns.Add(GetTeamMob("psyduck", "", "water_gun", "confusion", "", "", new RandRange(28), "wander_normal"), new IntRange(2, 6), 10);
                 poolSpawn.Spawns.Add(GetTeamMob("stunky", "aftermath", "poison_gas", "fury_swipes", "", "", new RandRange(27), "wander_normal"), new IntRange(4, 8), 10);
 
                 poolSpawn.Spawns.Add(GetTeamMob("pignite", "", "flame_charge", "", "", "", new RandRange(27), "wander_normal"), new IntRange(4, 8), 10);
@@ -7968,7 +7968,8 @@ namespace DataGenerator.Data
                 floorSegment.ZoneSteps.Add(tileSpawn);
 
                 AddItemSpreadZoneStep(floorSegment, new SpreadPlanSpaced(new RandRange(3, 5), new IntRange(0, max_floors)), new MapItem("food_apple"), new MapItem("food_banana"));
-                AddItemSpreadZoneStep(floorSegment, new SpreadPlanSpaced(new RandRange(4, 7), new IntRange(0, max_floors)), new MapItem("berry_leppa"));
+                AddItemSpreadZoneStep(floorSegment, new SpreadPlanSpaced(new RandRange(1, 3), new IntRange(0, 8)), new MapItem("berry_leppa"));
+                AddItemSpreadZoneStep(floorSegment, new SpreadPlanSpaced(new RandRange(4, 7), new IntRange(8, max_floors)), new MapItem("berry_leppa"));
                 AddItemSpreadZoneStep(floorSegment, new SpreadPlanQuota(new RandRange(1), new IntRange(soft_max, max_floors)), new MapItem("apricorn_red"), new MapItem("apricorn_yellow"));
                 AddItemSpreadZoneStep(floorSegment, new SpreadPlanQuota(new RandDecay(2, 8, 50), new IntRange(0, max_floors)), new MapItem("key", 1));
                 AddItemSpreadZoneStep(floorSegment, new SpreadPlanSpaced(new RandRange(2, max_floors - 1), new IntRange(8, max_floors)), new MapItem("orb_cleanse"));

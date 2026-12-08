@@ -1,92 +1,158 @@
 Sheet: Hardcode
-    * Added MENU_FILTER_ALL
-    * Added MENU_FILTER_BOXES
-    * Added MENU_FILTER_EQUIP
-    * Added MENU_FILTER_EXCL
-    * Added MENU_FILTER_FOOD
-    * Added MENU_FILTER_OTHER
-    * Added MENU_FILTER_THROW
-    * Added MENU_FILTER_TM
-    * Added MENU_FILTER_TOOLS
+    * Added BOARD_TAKEN_TITLE
+    * Added MENU_JOB_ACCEPTED
+    * Added MENU_JOB_CLIENT
+    * Added MENU_JOB_DELETE, transferred from MENU_DELETE
+    * Added MENU_JOB_DIFFICULTY
+    * Added MENU_JOB_OBJECTIVE
+    * Added MENU_JOB_OBJECTIVE_DEFAULT
+    * Added MENU_JOB_OBJECTIVE_DELIVERY
+    * Added MENU_JOB_OBJECTIVE_ESCORT
+    * Added MENU_JOB_OBJECTIVE_EXPLORATION
+    * Added MENU_JOB_OBJECTIVE_LOST_ITEM
+    * Added MENU_JOB_OBJECTIVE_OUTLAW
+    * Added MENU_JOB_OBJECTIVE_OUTLAW_FLEE
+    * Added MENU_JOB_OBJECTIVE_OUTLAW_ITEM
+    * Added MENU_JOB_OBJECTIVE_OUTLAW_ITEM_UNK
+    * Added MENU_JOB_OBJECTIVE_OUTLAW_MONSTER_HOUSE
+    * Added MENU_JOB_OBJECTIVE_REACH_SEGMENT
+    * Added MENU_JOB_OBJECTIVE_RESCUE_FRIEND
+    * Added MENU_JOB_OBJECTIVE_RESCUE_SELF
+    * Added MENU_JOB_OBJECTIVES_TITLE
+    * Added MENU_JOB_PLACE
+    * Added MENU_JOB_REWARD
+    * Added MENU_JOB_REWARD_DOUBLE
+    * Added MENU_JOB_REWARD_DOUBLE_UNK
+    * Added MENU_JOB_REWARD_SINGLE
+    * Added MENU_JOB_REWARD_UNKNOWN
+    * Added MENU_JOB_SUMMARY
+    * Added MENU_JOB_SUSPEND
+    * Added MENU_JOB_TAKE
+    * Added MENU_OPTION_JOBLIST
+    * Added MENU_OPTION_OBJECTIVES_LIST
 
 Sheet: Content
-    * Changed MSG_CANT_RECRUIT_RATE from "But it wasn't good enough for {0}..." to "{0} doesn't seem interested in this Apricorn..."
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_CHAR
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_CHAR_PROMPT
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_EXTRA
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_ITEM
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_ITEM_STORAGE
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_MONEY
+    * Added DLG_MISSION_COMPLETED_CUTSCENE_AWARD_RANK_UP
+    * Added DLG_MISSION_CONTINUE_CONFIRM
+    * Added DLG_MISSION_CONTINUE_NO_ONGOING
+    * Added DLG_MISSION_CONTINUE_ONGOING
+    * Added DLG_MISSION_DELIVERY_CONFIRM
+    * Added DLG_MISSION_DELIVERY_DENY
+    * Added DLG_MISSION_DELIVERY_FOUND
+    * Added DLG_MISSION_DELIVERY_NO_ITEM
+    * Added DLG_MISSION_DELIVERY_NO_ITEM_CHAR
+    * Added DLG_MISSION_ESCORT_ADD
+    * Added DLG_MISSION_ESCORT_ADD_PLURAL
+    * Added DLG_MISSION_ESCORT_DEPART
+    * Added DLG_MISSION_ESCORT_FAINTED
+    * Added DLG_MISSION_ESCORT_REACHED
+    * Added DLG_MISSION_ESCORT_THANKS
+    * Added DLG_MISSION_ESCORT_UNAVAILABLE
+    * Added DLG_MISSION_EXPLORATION_DEPART
+    * Added DLG_MISSION_EXPLORATION_REACHED
+    * Added DLG_MISSION_EXPLORATION_THANKS
+    * Added DLG_MISSION_LOST_ITEM_RETRIEVED
+    * Added DLG_MISSION_OUTLAW_BOSS_DEFEATED
+    * Added DLG_MISSION_OUTLAW_DEFEATED
+    * Added DLG_MISSION_OUTLAW_FLED
+    * Added DLG_MISSION_OUTLAW_FLEE
+    * Added DLG_MISSION_OUTLAW_HOUSE_DEFEATED
+    * Added DLG_MISSION_OUTLAW_ITEM_RETRIEVED
+    * Added DLG_MISSION_OUTLAW_ITEM_UNK_DEFEATED
+    * Added DLG_MISSION_OUTLAW_ITEM_UNK_RETRIEVED
+    * Added DLG_MISSION_OUTLAW_MINIONS_DEFEATED
+    * Added DLG_MISSION_OUTLAW_MONSTER_HOUSE, transferred from DLG_MISSION_OUTLAW_TRAP
+    * Added DLG_MISSION_OUTLAW_REACHED, transferred from DLG_MISSION_OUTLAW
+    * Added DLG_MISSION_OUTLAW_SPAWN_FAIL
+    * Added DLG_MISSION_RESCUE_CONFIRM, transferred from DLG_MISSION_RESCUE_DONE
+    * Added DLG_MISSION_RESCUE_FOUND
+    * Added DLG_MISSION_TARGET_LEFT
+    * Significantly changed TALK_OUTLAW_DISGUISE_001 from "[tmp]Hey it's me, manager. I'm okay after all!" to "Looking for Swalot?[pause=0]\nYes,[pause=30] that's me.[br]I'm fine now,[pause=30] so you can go back to your camp, fufufu..."
+    * Significantly changed TALK_OUTLAW_DISGUISE_002 from "[tmp]Don't worry, I'll be right back on the mountain, kekeke..." to "Like I said,[pause=0] you should go back now.[pause=0] Tell those other teammates I'll be fine, fufufu..."
+    * Significantly changed TALK_OUTLAW_DISGUISE_003 from "[tmp]I said you should go now.  There's nothing here for you." to "...I said you should go now.[pause=0] There's nothing here for you!"
+    * Significantly changed TALK_OUTLAW_DISGUISE_004 from "[tmp]fufufu... so you're not fooled after all." to "Fufufu...[pause=30] how perceptive of you to see through my disguise."
+    * Significantly changed TALK_OUTLAW_DISGUISE_005 from "[tmp]Fine, we'll do this the hard way!" to "Fine,[pause=30] we'll do this the hard way!"
+    * Changed TALK_OUTLAW_DISGUISE_ATTACKED from "[tmp]What? How!?" to "What?[pause=30] How!?"
 
 Sheet: Script
-    * Significantly changed ground\canyon_camp/Deliver_Line_007 from "" to "[tmp](Deliver) Thanks for discovering this cave.  We're putting supplies there."
-    * Changed ground\rest_stop/Special_Event_001 from "[emote=Special0]I am...[pause=0][emote=Normal] awake.[scroll]You've waited long for my awakening, haven't you?[br]Seven days and seven nights... you must be truly patient.[br]For that patience...[pause=0] I will grant you what you desire." to "[emote=Special0]I am...[pause=0][emote=Normal] awake.[scroll]Did you wait a long time for me?[br]Seven days and seven nights... you're really patient.[br]For that patience...[pause=0] I will grant you what you desire."
-    * Significantly changed ground\rest_stop/Storehouse_Line_001 from "[tmp]Thanks for discovering this cave.  We're putting supplies here." to "A new camp means a new supply route![pause=0]\nWe must set up storage here at once!"
+    * Significantly changed ground\canyon_camp/Carry_Line_006 from "[tmp](Carry) Thanks for discovering this cave.  We're putting supplies there." to "There were rumors of a passage in the mountains ever since the first wave of trailblazers.[br]Looks like they were true all along!"
+    * Changed ground\canyon_camp/Curious_Line_001 from "There's not much treasure in Depleted Valley anymore. There's only a few shops." to "There's not much treasure in Depleted Valley anymore. There's only a few shops..."
+    * Significantly changed ground\canyon_camp/Deliver_Line_007 from "[tmp](Deliver) Thanks for discovering this cave.  We're putting supplies there." to "Thanks for opening the way to the Cave Shelter![br]There hasn't been a new area discovered in a long time."
+    * Erased contents of ground\cliff_camp/Carry_Line_002
+    * Deleted key ground\cliff_camp/Carry_Line_005
+    * Erased contents of ground\cliff_camp/Deliver_Line_002
+    * Deleted key ground\cliff_camp/Deliver_Line_005
+    * Deleted key ground\cliff_camp/Storehouse_Line_005
+    * Deleted key ground\cliff_camp/Storehouse_Line_006
+    * Significantly changed ground\end_ambush_forest/Ending_Cutscene_Line_001 from "[tmp]You win this round, but I'll be back." to "Hrgh..."
+    * Added ground\end_ambush_forest/Ending_Cutscene_Line_002
+    * Added ground\end_ambush_forest/Ending_Cutscene_Line_003
+    * Added ground\end_ambush_forest/Ending_Cutscene_Line_004
+    * Added ground\end_ambush_forest/Ending_Cutscene_Line_005
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_001 from "You must be {0}..." to "You must be {0}...[pause=0]\nMy associates informed me of your arrival."
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_002 from "What an unfortunate state of affairs this is...[br]My name is {0},[pause=0] leader of the {1}.[br]And we are the rightful owners of this island,[pause=0] inherited from the legendary guildmaster.[br]The land,[pause=0] the dungeons,[pause=0] and all their treasures...[br]They've been in our family's name for three generations." to "Allow me to introduce myself...[pause=0]\nMy name is {0},[pause=0] leader of the {1}.[br]This island has been under our name for three generations,[pause=0] inherited from the legendary guildmaster.[br]The dungeons,[pause=0] their treasures,[pause=0] and even all the Pokemon...[br]All of it falls under our ownership![br]Soon,[pause=30] those who live on it will know our legacy!"
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_003 from "So what does that make you?" to "Do you see now?[pause=0] Where you stand in the order of this land?"
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_004 from "Tresspassers!" to "Insolent meddlers!"
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_005 from "Outlaws!" to "Disobedient servants!"
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_006 from "If that little cargo group wants to set up a supply route in my woods,[pause=0] they deserve to pay a tithe.[br]I expected a little fuss,[pause=0] but it was truly disrespectful for them to resort to this.[br]Smuggling goods through my routes,[pause=30] attacking my associates,[pause=30] and now a bounty...[br]{0}...[pause=0]\nYou've made a mistake in taking up their offer..." to "Our preparations are of highest importance,[pause=0] far too great for your petty concerns.[br]If that little cargo group wants to set up a supply route in my woods,[pause=0] they deserve to pay a tithe.[br]I expected a little fuss,[pause=0] but it was truly disrespectful for them to resort to this.[br]{0}...[pause=0] Any reward they can offer you is a mere pittance."
+    * Significantly changed ground\end_ambush_forest/Expo_Cutscene_Line_007 from "So allow me to give you a better one...[pause=60]\nan offer you can't refuse!" to "So[pause=30] allow me to give you a better one...[pause=60]\nan offer you can't refuse!"
+    * Added ground\end_ambush_forest/Expo_Cutscene_Line_008
+    * Added ground\end_ambush_forest/Expo_Cutscene_Line_009
+    * Added ground\end_ambush_forest/Expo_Cutscene_Line_010
+    * Added ground\end_ambush_forest/Expo_Cutscene_Line_011
+    * Erased contents of ground\end_ambush_forest/Expo_Cutscene_Short
+    * Added ground\end_ambush_forest/Expo_Cutscene_Short_001
+    * Added ground\end_ambush_forest/Expo_Cutscene_Short_002
+    * Changed ground\final_stop/Rival_1_Line_001 from "This cold is nothing compared to the shame I'll feel if I let {0} get ahead!" to "This cold cuts me to the very bone...[scroll]But it's nothing compared to the shame I'll feel if I let {0} get ahead!"
+    * Added ground\final_stop/Storehouse_Complete_001
+    * Added ground\final_stop/Storehouse_Complete_002
+    * Added ground\final_stop/Storehouse_Complete_003
+    * Added ground\final_stop/Storehouse_Complete_004
+    * Added ground\final_stop/Storehouse_Complete_005
+    * Added ground\final_stop/Storehouse_Complete_006
+    * Added ground\final_stop/Storehouse_Complete_007
+    * Added ground\final_stop/Storehouse_Help_001
+    * Added ground\final_stop/Storehouse_Help_002
+    * Added ground\final_stop/Storehouse_Help_003
+    * Added ground\final_stop/Storehouse_Help_004
+    * Erased contents of ground\rest_stop/Carry_Line_001
+    * Significantly changed ground\rest_stop/Carry_Line_002 from "[tmp]Some thugs beat our guys up in Copper Quarry!  Teach them a lesson! (You already have the quest)" to "What's the deal these guys and their land claims?[pause=0] This place is supposed to be unexplored territory."
+    * Significantly changed ground\rest_stop/Carry_Line_003 from "[tmp](Carry) Thanks for getting back the supplies!" to "I wonder if we'll run into any more trouble with that {0}..."
+    * Significantly changed ground\rest_stop/Carry_Line_004 from "[tmp](Carry) Thanks for protecting us!" to "The dream of reaching the Guildmaster Summit is alive again!"
+    * Significantly changed ground\rest_stop/Carry_Line_005 from "[tmp](Carry) We're getting ready to go to snow camp." to "I trained up and evolved![pause=0]\nI'm ready for {0}!"
+    * Significantly changed ground\rest_stop/Deliver_Line_001 from "[tmp](Deliver) Some thugs beat our guys up in Copper Quarry!  Teach them a lesson!" to "The {0} sounded pretty upset that we set foot here at all..."
+    * Significantly changed ground\rest_stop/Deliver_Line_002 from "[tmp]Some thugs beat our guys up in Copper Quarry!  Teach them a lesson! (You already have the quest)" to "Let's get back to pitching a tent here."
+    * Significantly changed ground\rest_stop/Deliver_Line_003 from "[tmp](Deliver) Thanks for getting back the supplies!" to "The camp is all set up!"
+    * Significantly changed ground\rest_stop/Deliver_Line_004 from "[tmp](Deliver) Thanks for protecting us!" to "This will be our most dangerous trek yet."
+    * Changed ground\rest_stop/Deliver_Line_006 to ground\rest_stop/Deliver_Line_005, retaining translations
+    * Erased contents of ground\rest_stop/Deliver_Line_006
+    * Deleted key ground\rest_stop/Rival_1_Help_Line_003
+    * Added ground\rest_stop/Storehouse_Complete_001
+    * Added ground\rest_stop/Storehouse_Help_001
+    * Added ground\rest_stop/Storehouse_Help_002
+    * Added ground\rest_stop/Storehouse_Help_003
+    * Added ground\rest_stop/Storehouse_Help_004
+    * Changed ground\rest_stop/Storehouse_Line_001 from "A new camp means a new supply route![pause=0]\nWe must set up storage here at once!" to "A new camp means a new supply route![pause=0]\nWe must set up camp here at once!"
+    * Significantly changed ground\rest_stop/Storehouse_Line_002 from "[tmp]Some thugs beat our guys up in Copper Quarry!  Teach them a lesson!" to "I've got a bounty to take down that {0} in {1}!"
+    * Significantly changed ground\rest_stop/Storehouse_Line_003 from "[tmp]Some thugs beat our guys up in Copper Quarry!  Teach them a lesson! (You already have the quest)" to "Those berries give a major stat boost in dungeons![br]They make a great blend at the Juice Shop too.[pause=0] You should try a gulp sometime!"
+    * Significantly changed ground\rest_stop/Storehouse_Line_004 from "[tmp]Thanks for getting back the supplies!  Have a reward!" to "We're ready to supply the next wave of trailblazers!"
+    * Significantly changed ground\rest_stop/Storehouse_Line_005 from "[tmp]Thanks for protecting us!" to "The road to the new camp is long.[pause=0]\nLet's prepare together!"
+    * Erased contents of ground\rest_stop/Storehouse_Line_006
+    * Erased contents of ground\rest_stop/Storehouse_Line_007
 
 Sheet: Abilities
 
 Sheet: Items
-    * Added 0015-loot_rotom_catalog-0000|data.Name
-    * Added 0015-loot_rotom_catalog-0001|data.Desc
-    * Added 0017-xcl_family_amaura_00-0000|data.Name
-    * Added 0017-xcl_family_archen_00-0000|data.Name
-    * Added 0017-xcl_family_axew_00-0000|data.Name
-    * Added 0017-xcl_family_binacle_01-0000|data.Name
-    * Added 0017-xcl_family_capsakid_00-0000|data.Name
-    * Added 0017-xcl_family_carbink_00-0000|data.Name
-    * Added 0017-xcl_family_chespin_01-0000|data.Name
-    * Added 0017-xcl_family_clauncher_00-0000|data.Name
-    * Added 0017-xcl_family_deerling_00-0000|data.Name
-    * Added 0017-xcl_family_diancie_00-0000|data.Name
-    * Added 0017-xcl_family_drilbur_00-0000|data.Name
-    * Added 0017-xcl_family_durant_00-0000|data.Name
-    * Added 0017-xcl_family_emolga_00-0000|data.Name
-    * Added 0017-xcl_family_espurr_00-0000|data.Name
-    * Added 0017-xcl_family_fennekin_02-0000|data.Name
-    * Added 0017-xcl_family_ferroseed_00-0000|data.Name
-    * Added 0017-xcl_family_flabebe_00-0000|data.Name
-    * Added 0017-xcl_family_froakie_01-0000|data.Name
-    * Added 0017-xcl_family_furfrou_00-0000|data.Name
-    * Added 0017-xcl_family_galar_fossils_00-0000|data.Name
-    * Added 0017-xcl_family_galar_fossils_01-0000|data.Name
-    * Added 0017-xcl_family_galar_fossils_03-0000|data.Name
-    * Added 0017-xcl_family_galar_fossils_06-0000|data.Name
-    * Added 0017-xcl_family_galar_fossils_09-0000|data.Name
-    * Added 0017-xcl_family_golett_00-0000|data.Name
-    * Added 0017-xcl_family_goomy_04-0000|data.Name
-    * Added 0017-xcl_family_gothita_00-0000|data.Name
-    * Added 0017-xcl_family_helioptile_01-0000|data.Name
-    * Added 0017-xcl_family_honedge_02-0000|data.Name
-    * Added 0017-xcl_family_hoopa_00-0000|data.Name
-    * Added 0017-xcl_family_klefki_01-0000|data.Name
-    * Added 0017-xcl_family_lillipup_00-0000|data.Name
-    * Added 0017-xcl_family_litwick_00-0000|data.Name
-    * Added 0017-xcl_family_maractus_00-0000|data.Name
-    * Deleted key 0017-xcl_family_meowth_00-0000|data.Name
-    * Added 0017-xcl_family_meowth_01-0000|data.Name, transferred from 0017-xcl_family_meowth_00-0000|data.Name
-    * Added 0017-xcl_family_mienfoo_00-0000|data.Name
-    * Added 0017-xcl_family_minccino_00-0000|data.Name
-    * Added 0017-xcl_family_noibat_04-0000|data.Name
-    * Added 0017-xcl_family_oshawott_00-0000|data.Name
-    * Added 0017-xcl_family_patrat_00-0000|data.Name
-    * Added 0017-xcl_family_pawniard_00-0000|data.Name
-    * Added 0017-xcl_family_phantump_03-0000|data.Name
-    * Added 0017-xcl_family_pumpkaboo_02-0000|data.Name
-    * Added 0017-xcl_family_purrloin_00-0000|data.Name
-    * Added 0017-xcl_family_sewaddle_00-0000|data.Name
-    * Added 0017-xcl_family_sigilyph_00-0000|data.Name
-    * Added 0017-xcl_family_sigilyph_01-0000|data.Name
-    * Added 0017-xcl_family_sigilyph_04-0000|data.Name
-    * Significantly changed 0017-xcl_family_sneasel_00-0000|data.Name from "Ruin Armlet" to "Dire Armlet"
-    * Added 0017-xcl_family_sneasel_01-0000|data.Name, transferred from 0017-xcl_family_sneasel_00-0000|data.Name
-    * Added 0017-xcl_family_snivy_00-0000|data.Name
-    * Added 0017-xcl_family_solosis_00-0000|data.Name
-    * Added 0017-xcl_family_tepig_00-0000|data.Name
-    * Added 0017-xcl_family_timburr_00-0000|data.Name
-    * Added 0017-xcl_family_tympole_00-0000|data.Name
-    * Added 0017-xcl_family_veluza_00-0000|data.Name
-    * Added 0017-xcl_family_venipede_00-0000|data.Name
-    * Added 0017-xcl_family_volcanion_00-0000|data.Name
-    * Added 0017-xcl_family_woobat_00-0000|data.Name
-    * Added 0017-xcl_family_yamask_00-0000|data.Name
-    * Added 0017-xcl_family_zygarde_00-0000|data.Name
-    * Added 0017-xcl_family_zygarde_01-0000|data.Name
 
 Sheet: MapStatuses
+    * Added 0000-escape_sequence-0000|data.Name
+    * Added 0000-escape_sequence-0001|data.Desc
 
 Sheet: Moves
 

@@ -17,6 +17,8 @@ Key		EN
 0000-diamond_dust-0001|data.Desc		
 0000-electric_terrain-0000|data.Name		Electric Terrain
 0000-electric_terrain-0001|data.Desc		Electric-type attacks are boosted, and all Pokémon on the floor cannot sleep.
+0000-escape_sequence-0000|data.Name		Escape Sequence
+0000-escape_sequence-0001|data.Desc		
 0000-foe_fov-0000|data.Name		Foe FOV
 0000-foe_fov-0001|data.Desc		
 0000-fog-0000|data.Name		Fog
